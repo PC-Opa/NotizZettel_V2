@@ -6,17 +6,7 @@
       "erledigt": false
     },
     {
-      "text": "FeuchtePap",
-      "haendler": "L",
-      "erledigt": false
-    },
-    {
       "text": "Iso",
-      "haendler": "L",
-      "erledigt": false
-    },
-    {
-      "text": "Topa",
       "haendler": "L",
       "erledigt": false
     },
@@ -318,6 +308,8 @@
     "salami",
     "pizzagewürz",
     "brot",
-    "obst/gemüse"
+    "obst/gemüse",
+    "feuchtepap",
+    "topa"
   ]
 }
