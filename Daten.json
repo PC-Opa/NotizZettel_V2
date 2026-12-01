@@ -14,6 +14,16 @@
       "text": "Kaffeerührer",
       "haendler": "Ac",
       "erledigt": false
+    },
+    {
+      "text": "Gulasch",
+      "haendler": "",
+      "erledigt": false
+    },
+    {
+      "text": "AmazonRetour",
+      "haendler": "",
+      "erledigt": false
     }
   ],
   "woerter": [
@@ -25,6 +35,7 @@
     "AAA",
     "Akku",
     "Almighurt",
+    "AmazonRetour",
     "Apfel-Breaburn",
     "Apotheke",
     "Aufschnitt",
@@ -72,6 +83,7 @@
     "GetränkeKinder",
     "Gewürzgurken",
     "Griller",
+    "Gulasch",
     "Gurken",
     "Hack",
     "Hähnchen/Putenbrust",
