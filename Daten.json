@@ -24,6 +24,16 @@
       "text": "AmazonRetour",
       "haendler": "",
       "erledigt": true
+    },
+    {
+      "text": "Brot",
+      "haendler": "L",
+      "erledigt": false
+    },
+    {
+      "text": "Küchentücher",
+      "haendler": "",
+      "erledigt": false
     }
   ],
   "woerter": [
@@ -106,6 +116,7 @@
     "Knabberkram",
     "Kochschinken",
     "Kreuterbutter",
+    "Küchentücher",
     "LaFlute",
     "lang",
     "Laptop",
@@ -319,7 +330,6 @@
     "bunte tüte 3*",
     "salami",
     "pizzagewürz",
-    "brot",
     "obst/gemüse",
     "feuchtepap",
     "topa"
