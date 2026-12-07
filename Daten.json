@@ -21,11 +21,6 @@
       "erledigt": false
     },
     {
-      "text": "AmazonRetour",
-      "haendler": "",
-      "erledigt": true
-    },
-    {
       "text": "Brot",
       "haendler": "L",
       "erledigt": false
@@ -33,6 +28,11 @@
     {
       "text": "Küchentücher",
       "haendler": "",
+      "erledigt": false
+    },
+    {
+      "text": "Kamilleextrakt",
+      "haendler": "R",
       "erledigt": false
     }
   ],
@@ -108,6 +108,7 @@
     "Kaffeerührer",
     "Kaffeesahne",
     "Kaffeesahne/milch",
+    "Kamilleextrakt",
     "Kartoffeln",
     "Kartoffelsalat",
     "Käse",
@@ -332,6 +333,7 @@
     "pizzagewürz",
     "obst/gemüse",
     "feuchtepap",
-    "topa"
+    "topa",
+    "amazonretour"
   ]
 }
