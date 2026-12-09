@@ -1,13 +1,18 @@
 {
   "notizen": [
     {
-      "text": "Shampoo",
-      "haendler": "R",
+      "text": "iso",
+      "haendler": "L",
       "erledigt": false
     },
     {
-      "text": "Iso",
+      "text": "Brot",
       "haendler": "L",
+      "erledigt": false
+    },
+    {
+      "text": "Shampoo",
+      "haendler": "R",
       "erledigt": false
     },
     {
@@ -18,11 +23,6 @@
     {
       "text": "Gulasch",
       "haendler": "",
-      "erledigt": false
-    },
-    {
-      "text": "Brot",
-      "haendler": "L",
       "erledigt": false
     },
     {
@@ -232,6 +232,7 @@
     "pc-opa",
     "kekse",
     "schnitzel",
+    "sahne",
     "nudelsalat",
     "steak",
     "reis",
@@ -277,6 +278,7 @@
     "aufschnitt",
     "gefl.fleischwurst",
     "eier12",
+    "magentropfen",
     "magnesium",
     "speckklüten",
     "kaffee heinke 5x",
@@ -284,6 +286,7 @@
     "obst",
     "gas",
     "wermut-trocken,apotheke",
+    "feuchtepap",
     "destiliertes",
     "destiliertes wasser",
     "selter",
@@ -292,28 +295,31 @@
     "zitronensäure",
     "beckensteine",
     "obst ?",
-    "bonbon",
-    "schokocreme",
-    "speckwürfel",
-    "petersilie",
-    "milch",
     "kartoffeln",
+    "petersilie",
+    "zwiebeln",
+    "speckwürfel",
+    "schokocreme",
+    "bonbon",
     "vanille-extrakt",
     "toast",
+    "salami",
     "schokolade",
     "paprika rot",
+    "milch",
     "drillinge",
-    "tee",
-    "kochschinken",
     "duftperlen",
     "mettwurst",
-    "natron",
+    "tee",
+    "kochschinken",
     "kaffeesahne/milch",
+    "natron",
+    "kä",
+    "käse",
     "bockwurst 1000gr",
     "mettenden",
     "spannbettlaken",
     "tomatenmark",
-    "kä",
     "rihack",
     "wurstsalat",
     "butter",
@@ -321,18 +327,12 @@
     "fischermans",
     "aaa akku",
     "laflute",
-    "magentropfen",
-    "sahne",
     "obst-gemüse",
-    "käse",
     "weiße bohnen",
-    "zwiebeln",
     "senf",
     "bunte tüte 3*",
-    "salami",
     "pizzagewürz",
     "obst/gemüse",
-    "feuchtepap",
     "topa",
     "amazonretour"
   ]
