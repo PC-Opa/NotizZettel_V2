@@ -1,18 +1,13 @@
 {
   "notizen": [
     {
-      "text": "iso",
-      "haendler": "L",
-      "erledigt": false
-    },
-    {
-      "text": "Brot",
-      "haendler": "L",
-      "erledigt": false
-    },
-    {
       "text": "Shampoo",
       "haendler": "R",
+      "erledigt": false
+    },
+    {
+      "text": "Iso",
+      "haendler": "L",
       "erledigt": false
     },
     {
@@ -26,12 +21,27 @@
       "erledigt": false
     },
     {
+      "text": "Brot",
+      "haendler": "L",
+      "erledigt": false
+    },
+    {
       "text": "Küchentücher",
       "haendler": "",
       "erledigt": false
     },
     {
       "text": "Kamilleextrakt",
+      "haendler": "R",
+      "erledigt": false
+    },
+    {
+      "text": "Kaffeesahne/milch",
+      "haendler": "L",
+      "erledigt": false
+    },
+    {
+      "text": "Erkältungsdragees",
       "haendler": "R",
       "erledigt": false
     }
@@ -76,6 +86,7 @@
     "Eier12",
     "Eier18",
     "Eis",
+    "Erkältungsdragees",
     "evtl",
     "f",
     "Falsches",
@@ -232,7 +243,6 @@
     "pc-opa",
     "kekse",
     "schnitzel",
-    "sahne",
     "nudelsalat",
     "steak",
     "reis",
@@ -278,7 +288,6 @@
     "aufschnitt",
     "gefl.fleischwurst",
     "eier12",
-    "magentropfen",
     "magnesium",
     "speckklüten",
     "kaffee heinke 5x",
@@ -286,7 +295,6 @@
     "obst",
     "gas",
     "wermut-trocken,apotheke",
-    "feuchtepap",
     "destiliertes",
     "destiliertes wasser",
     "selter",
@@ -295,31 +303,27 @@
     "zitronensäure",
     "beckensteine",
     "obst ?",
-    "kartoffeln",
-    "petersilie",
-    "zwiebeln",
-    "speckwürfel",
-    "schokocreme",
     "bonbon",
+    "schokocreme",
+    "speckwürfel",
+    "petersilie",
+    "milch",
+    "kartoffeln",
     "vanille-extrakt",
     "toast",
-    "salami",
     "schokolade",
     "paprika rot",
-    "milch",
     "drillinge",
-    "duftperlen",
-    "mettwurst",
     "tee",
     "kochschinken",
-    "kaffeesahne/milch",
+    "duftperlen",
+    "mettwurst",
     "natron",
-    "kä",
-    "käse",
     "bockwurst 1000gr",
     "mettenden",
     "spannbettlaken",
     "tomatenmark",
+    "kä",
     "rihack",
     "wurstsalat",
     "butter",
@@ -327,12 +331,18 @@
     "fischermans",
     "aaa akku",
     "laflute",
+    "magentropfen",
+    "sahne",
     "obst-gemüse",
+    "käse",
     "weiße bohnen",
+    "zwiebeln",
     "senf",
     "bunte tüte 3*",
+    "salami",
     "pizzagewürz",
     "obst/gemüse",
+    "feuchtepap",
     "topa",
     "amazonretour"
   ]
