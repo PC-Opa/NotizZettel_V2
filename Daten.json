@@ -6,23 +6,8 @@
       "erledigt": false
     },
     {
-      "text": "Iso",
-      "haendler": "L",
-      "erledigt": false
-    },
-    {
       "text": "Kaffeerührer",
       "haendler": "Ac",
-      "erledigt": false
-    },
-    {
-      "text": "Gulasch",
-      "haendler": "",
-      "erledigt": false
-    },
-    {
-      "text": "Brot",
-      "haendler": "L",
       "erledigt": false
     },
     {
@@ -31,18 +16,8 @@
       "erledigt": false
     },
     {
-      "text": "Kamilleextrakt",
-      "haendler": "R",
-      "erledigt": false
-    },
-    {
       "text": "Kaffeesahne/milch",
       "haendler": "L",
-      "erledigt": false
-    },
-    {
-      "text": "Erkältungsdragees",
-      "haendler": "R",
       "erledigt": false
     }
   ],
@@ -344,6 +319,11 @@
     "obst/gemüse",
     "feuchtepap",
     "topa",
-    "amazonretour"
+    "amazonretour",
+    "iso",
+    "gulasch",
+    "brot",
+    "kamilleextrakt",
+    "erkältungsdragees"
   ]
 }
