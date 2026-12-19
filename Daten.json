@@ -19,6 +19,36 @@
       "text": "Obst",
       "haendler": "",
       "erledigt": false
+    },
+    {
+      "text": "Apfel",
+      "haendler": "",
+      "erledigt": false
+    },
+    {
+      "text": "Schmalz",
+      "haendler": "",
+      "erledigt": false
+    },
+    {
+      "text": "Rotkohl",
+      "haendler": "",
+      "erledigt": false
+    },
+    {
+      "text": "Kartoffeln",
+      "haendler": "",
+      "erledigt": false
+    },
+    {
+      "text": "Fond",
+      "haendler": "E",
+      "erledigt": false
+    },
+    {
+      "text": "Pilze ganze Köpfe",
+      "haendler": "",
+      "erledigt": false
     }
   ],
   "woerter": [
@@ -31,6 +61,7 @@
     "Akku",
     "Almighurt",
     "AmazonRetour",
+    "Apfel",
     "Apfel-Breaburn",
     "Apotheke",
     "Aufschnitt",
@@ -72,6 +103,7 @@
     "Frikassee",
     "Fruchtzucker",
     "Führung",
+    "ganze",
     "Gas",
     "GeflFleischwurst",
     "GeflJagdwurst",
@@ -103,6 +135,7 @@
     "Kekse",
     "Knabberkram",
     "Kochschinken",
+    "Köpfe",
     "Kreuterbutter",
     "Küchentücher",
     "LaFlute",
@@ -146,9 +179,11 @@
     "RiHa",
     "RiHack",
     "rot",
+    "Rotkohl",
     "Rotwein",
     "Sahne",
     "Salami",
+    "Schmalz",
     "Schmierkäse",
     "Schokocreme",
     "Schokolade",
@@ -283,7 +318,6 @@
     "speckwürfel",
     "petersilie",
     "milch",
-    "kartoffeln",
     "vanille-extrakt",
     "toast",
     "schokolade",
@@ -325,7 +359,6 @@
     "brot",
     "kamilleextrakt",
     "erkältungsdragees",
-    "fond",
     "shampoo",
     "kaffeerührer",
     "schmierkäse"
