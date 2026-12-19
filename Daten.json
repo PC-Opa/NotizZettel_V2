@@ -1,16 +1,6 @@
 {
   "notizen": [
     {
-      "text": "Shampoo",
-      "haendler": "R",
-      "erledigt": false
-    },
-    {
-      "text": "Kaffeerührer",
-      "haendler": "Ac",
-      "erledigt": false
-    },
-    {
       "text": "Küchentücher",
       "haendler": "",
       "erledigt": false
@@ -23,16 +13,6 @@
     {
       "text": "Suppengrün",
       "haendler": "",
-      "erledigt": false
-    },
-    {
-      "text": "Schmierkäse",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
-      "text": "Fond",
-      "haendler": "E",
       "erledigt": false
     },
     {
@@ -344,6 +324,10 @@
     "gulasch",
     "brot",
     "kamilleextrakt",
-    "erkältungsdragees"
+    "erkältungsdragees",
+    "fond",
+    "shampoo",
+    "kaffeerührer",
+    "schmierkäse"
   ]
 }
