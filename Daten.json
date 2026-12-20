@@ -6,21 +6,6 @@
       "erledigt": false
     },
     {
-      "text": "Kaffeesahne/milch",
-      "haendler": "L",
-      "erledigt": false
-    },
-    {
-      "text": "Suppengrün",
-      "haendler": "",
-      "erledigt": false
-    },
-    {
-      "text": "Obst",
-      "haendler": "",
-      "erledigt": false
-    },
-    {
       "text": "Apfel",
       "haendler": "",
       "erledigt": false
@@ -36,11 +21,6 @@
       "erledigt": false
     },
     {
-      "text": "Kartoffeln",
-      "haendler": "",
-      "erledigt": false
-    },
-    {
       "text": "Fond",
       "haendler": "E",
       "erledigt": false
@@ -48,6 +28,11 @@
     {
       "text": "Pilze ganze Köpfe",
       "haendler": "",
+      "erledigt": false
+    },
+    {
+      "text": "Milch",
+      "haendler": "L",
       "erledigt": false
     }
   ],
@@ -269,6 +254,7 @@
     "gewürzgurken",
     "nudeln",
     "kreuterbutter",
+    "suppengrün",
     "b",
     "eis",
     "balsamico",
@@ -305,6 +291,7 @@
     "speckklüten",
     "kaffee heinke 5x",
     "riha",
+    "obst",
     "gas",
     "wermut-trocken,apotheke",
     "feuchtepap",
@@ -317,6 +304,7 @@
     "zitronensäure",
     "beckensteine",
     "obst ?",
+    "kartoffeln",
     "petersilie",
     "zwiebeln",
     "speckwürfel",
@@ -327,12 +315,12 @@
     "salami",
     "schokolade",
     "paprika rot",
-    "milch",
     "drillinge",
     "duftperlen",
     "mettwurst",
     "tee",
     "kochschinken",
+    "kaffeesahne/milch",
     "natron",
     "kä",
     "käse",
