@@ -1681,7 +1681,7 @@ function notizenNachHaendlerSortieren(liste) {
         return [];
     }
 
-    const reihenfolge = ["a", "ac", "l", "e", "r", "n"];
+    const reihenfolge = ["a", "ac", "e", "l", "r", "n"].sort();
 
     function holeRang(eintrag) {
         if (!eintrag || typeof eintrag.haendler !== "string") {
