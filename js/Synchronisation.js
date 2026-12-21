@@ -1672,113 +1672,87 @@ function lokaleDatenUebernehmen(
 
 
 // ============================================================
+// NOTIZEN NACH HÄNDLER SORTIEREN (A -> Ac -> L -> E -> R -> N)
+// ============================================================
+
+function notizenNachHaendlerSortieren(liste) {
+
+    if (!Array.isArray(liste)) {
+        return [];
+    }
+
+    const reihenfolge = ["a", "ac", "l", "e", "r", "n"];
+
+    function holeRang(eintrag) {
+        if (!eintrag || typeof eintrag.haendler !== "string") {
+            return 999;
+        }
+
+        const kuerzel = eintrag.haendler.trim().toLowerCase();
+        const index = reihenfolge.indexOf(kuerzel);
+
+        return index !== -1 ? index : 999;
+    }
+
+    return [...liste].sort(function (a, b) {
+        return holeRang(a) - holeRang(b);
+    });
+}
+
+// ============================================================
 // KOMPLETTE SYNCHRONISATION
 // ============================================================
 
 async function synchronisieren() {
 
-    if (
-        !githubVorhanden()
-    ) {
-
-        alert(
-            "Bitte zuerst die GitHub-Zugangsdaten speichern."
-        );
-
+    if (!githubVorhanden()) {
+        alert("Bitte zuerst die GitHub-Zugangsdaten speichern.");
         return false;
-
     }
 
+    const githubErgebnis = await githubDateiLesen();
 
-    const githubErgebnis =
-        await githubDateiLesen();
-
-
-    if (
-        !githubErgebnis
-    ) {
-
+    if (!githubErgebnis) {
         return false;
-
     }
 
+    const letzterStand = syncStandLaden();
+    const lokaleDaten = lokaleDatenErstellen();
 
-    const letzterStand =
-        syncStandLaden();
-
-
-    const lokaleDaten =
-        lokaleDatenErstellen();
-
-
-    const gemeinsameDaten =
-        zusammenfuehren(
-
-            lokaleDaten,
-
-            githubErgebnis.daten,
-
-            letzterStand
-
-        );
-
-
-    const gespeichert =
-        await githubDateiSpeichern(
-
-            gemeinsameDaten,
-
-            githubErgebnis.sha
-
-        );
-
-
-    if (
-        !gespeichert
-    ) {
-
-        return false;
-
-    }
-
-
-    lokaleDatenUebernehmen(
-        gemeinsameDaten
+    const gemeinsameDaten = zusammenfuehren(
+        lokaleDaten,
+        githubErgebnis.daten,
+        letzterStand
     );
 
-
-    syncStandSpeichern(
-        gemeinsameDaten
+    gemeinsameDaten.notizen = notizenNachHaendlerSortieren(
+        gemeinsameDaten.notizen
     );
 
+    const gespeichert = await githubDateiSpeichern(
+        gemeinsameDaten,
+        githubErgebnis.sha
+    );
 
-    if (
-        typeof anzeigen === "function"
-    ) {
+    if (!gespeichert) {
+        return false;
+    }
 
+    lokaleDatenUebernehmen(gemeinsameDaten);
+    syncStandSpeichern(gemeinsameDaten);
+
+    if (typeof anzeigen === "function") {
         anzeigen();
-
     }
 
-
-    if (
-        typeof vorschlaegeLoeschen === "function"
-    ) {
-
+    if (typeof vorschlaegeLoeschen === "function") {
         vorschlaegeLoeschen();
-
     }
 
-
-    alert(
-        "Synchronisation erfolgreich."
-    );
-
+    alert("Synchronisation erfolgreich.");
 
     return true;
-
 }
-
 
 // ============================================================
 // INITIALISIERUNG
@@ -1790,48 +1764,6 @@ document.addEventListener("DOMContentLoaded", function () {
     const btnSync = document.getElementById("BtnSync");
 
     if (btnSync) {
-        btnSync.addEventListener("click", async function () {
-            // 1. Führt deine normale GitHub-Synchronisation aus
-            await synchronisieren();
-
-            // 2. Sortiert danach die Liste nach A -> Ac -> L -> E -> R -> N
-            nachHaendlerSortieren();
-        });
+        btnSync.addEventListener("click", synchronisieren);
     }
 });
-
-function nachHaendlerSortieren() {
-    const liste = document.getElementById("liste");
-    if (!liste) return;
-
-    // Deine feste Wunsch-Reihenfolge
-    const reihenfolge = ["A", "AC", "L", "E", "R", "N"];
-
-    function holeHaendlerIndex(li) {
-        // Ignoriert den Text vom "Löschen"-Button
-        const clone = li.cloneNode(true);
-        clone.querySelectorAll("button").forEach(btn => btn.remove());
-        
-        const text = clone.textContent.trim().toUpperCase();
-
-        // Sucht nach dem Kürzel am Ende der Zeile (z.B. "... A" oder "·.. E")
-        for (let i = 0; i < reihenfolge.length; i++) {
-            const kuerzel = reihenfolge[i];
-            const regex = new RegExp(`([.·]\\s*|\\s+)${kuerzel}$`);
-            if (regex.test(text)) {
-                return i;
-            }
-        }
-        return 999; // Einträge ohne Händler landen ganz unten
-    }
-
-    const eintraege = Array.from(liste.getElementsByTagName("li"));
-
-    eintraege.sort((a, b) => {
-        return holeHaendlerIndex(a) - holeHaendlerIndex(b);
-    });
-
-    // Schreibt die sortierten Einträge zurück in die Liste
-    eintraege.forEach(li => liste.appendChild(li));
-}
-
