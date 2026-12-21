@@ -21,7 +21,22 @@
       "erledigt": false
     },
     {
+      "text": "Suppengrün",
+      "haendler": "E",
+      "erledigt": false
+    },
+    {
+      "text": "Kartoffeln",
+      "haendler": "E",
+      "erledigt": false
+    },
+    {
       "text": "Milch",
+      "haendler": "L",
+      "erledigt": false
+    },
+    {
+      "text": "Speckwürfel",
       "haendler": "L",
       "erledigt": false
     },
@@ -320,7 +335,6 @@
     "obst ?",
     "bonbon",
     "schokocreme",
-    "speckwürfel",
     "petersilie",
     "vanille-extrakt",
     "toast",
@@ -366,9 +380,7 @@
     "shampoo",
     "kaffeerührer",
     "schmierkäse",
-    "suppengrün",
     "obst",
-    "kartoffeln",
     "kaffeesahne/milch",
     "gas"
   ]
