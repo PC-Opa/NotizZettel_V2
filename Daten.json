@@ -6,11 +6,6 @@
       "erledigt": false
     },
     {
-      "text": "Milch",
-      "haendler": "L",
-      "erledigt": false
-    },
-    {
       "text": "Fond",
       "haendler": "E",
       "erledigt": false
@@ -23,6 +18,11 @@
     {
       "text": "Kühne Soßen",
       "haendler": "E",
+      "erledigt": false
+    },
+    {
+      "text": "Milch",
+      "haendler": "L",
       "erledigt": false
     },
     {
