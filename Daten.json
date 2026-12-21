@@ -26,6 +26,11 @@
       "erledigt": false
     },
     {
+      "text": "Joghurt",
+      "haendler": "L",
+      "erledigt": false
+    },
+    {
       "text": "Küchentücher",
       "haendler": "",
       "erledigt": false
@@ -110,6 +115,7 @@
     "Heinke",
     "Hohmann",
     "iso",
+    "Joghurt",
     "Kä",
     "Kaffee",
     "Kaffeerührer",
