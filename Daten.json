@@ -6,6 +6,11 @@
       "erledigt": false
     },
     {
+      "text": "Gas",
+      "haendler": "Ac",
+      "erledigt": false
+    },
+    {
       "text": "Fond",
       "haendler": "E",
       "erledigt": false
@@ -381,7 +386,6 @@
     "kaffeerührer",
     "schmierkäse",
     "obst",
-    "kaffeesahne/milch",
-    "gas"
+    "kaffeesahne/milch"
   ]
 }
