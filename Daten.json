@@ -11,27 +11,7 @@
       "erledigt": false
     },
     {
-      "text": "Fond",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
       "text": "Buschbohnen Grün",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
-      "text": "Kühne Soßen",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
-      "text": "Suppengrün",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
-      "text": "Kartoffeln",
       "haendler": "E",
       "erledigt": false
     },
@@ -47,21 +27,6 @@
     },
     {
       "text": "Küchentücher",
-      "haendler": "",
-      "erledigt": false
-    },
-    {
-      "text": "Apfel",
-      "haendler": "",
-      "erledigt": false
-    },
-    {
-      "text": "Schmalz",
-      "haendler": "",
-      "erledigt": false
-    },
-    {
-      "text": "Rotkohl",
       "haendler": "",
       "erledigt": false
     },
@@ -386,6 +351,13 @@
     "brot",
     "erkältungsdragees",
     "kaffeerührer",
-    "schmierkäse"
+    "schmierkäse",
+    "fond",
+    "kühne soßen",
+    "suppengrün",
+    "kartoffeln",
+    "apfel",
+    "schmalz",
+    "rotkohl"
   ]
 }
