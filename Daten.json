@@ -1,6 +1,36 @@
 {
   "notizen": [
     {
+      "text": "Ofen- und Grillschale",
+      "haendler": "A",
+      "erledigt": false
+    },
+    {
+      "text": "Gas",
+      "haendler": "Ac",
+      "erledigt": false
+    },
+    {
+      "text": "Milch",
+      "haendler": "L",
+      "erledigt": false
+    },
+    {
+      "text": "Fond",
+      "haendler": "E",
+      "erledigt": false
+    },
+    {
+      "text": "Buschbohnen Grün",
+      "haendler": "E",
+      "erledigt": false
+    },
+    {
+      "text": "Kühne Soßen",
+      "haendler": "E",
+      "erledigt": false
+    },
+    {
       "text": "Küchentücher",
       "haendler": "",
       "erledigt": false
@@ -21,33 +51,8 @@
       "erledigt": false
     },
     {
-      "text": "Fond",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
       "text": "Pilze ganze Köpfe",
       "haendler": "",
-      "erledigt": false
-    },
-    {
-      "text": "Ofen- und Grillschale",
-      "haendler": "A",
-      "erledigt": false
-    },
-    {
-      "text": "Buschbohnen Grün",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
-      "text": "Kühne Soßen",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
-      "text": "Milch",
-      "haendler": "L",
       "erledigt": false
     }
   ],
@@ -369,7 +374,6 @@
     "suppengrün",
     "obst",
     "kartoffeln",
-    "kaffeesahne/milch",
-    "gas"
+    "kaffeesahne/milch"
   ]
 }
