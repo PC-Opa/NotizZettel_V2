@@ -1784,29 +1784,54 @@ async function synchronisieren() {
 // INITIALISIERUNG
 // ============================================================
 
-document.addEventListener(
-    "DOMContentLoaded",
-    function () {
+document.addEventListener("DOMContentLoaded", function () {
+    githubLaden();
 
-        githubLaden();
+    const btnSync = document.getElementById("BtnSync");
 
+    if (btnSync) {
+        btnSync.addEventListener("click", async function () {
+            // 1. Führt deine normale GitHub-Synchronisation aus
+            await synchronisieren();
 
-        const btnSync =
-            document.getElementById(
-                "BtnSync"
-            );
-
-
-        if (
-            btnSync
-        ) {
-
-            btnSync.addEventListener(
-                "click",
-                synchronisieren
-            );
-
-        }
-
+            // 2. Sortiert danach die Liste nach A -> Ac -> L -> E -> R -> N
+            nachHaendlerSortieren();
+        });
     }
-);
+});
+
+function nachHaendlerSortieren() {
+    const liste = document.getElementById("liste");
+    if (!liste) return;
+
+    // Deine feste Wunsch-Reihenfolge
+    const reihenfolge = ["A", "AC", "L", "E", "R", "N"];
+
+    function holeHaendlerIndex(li) {
+        // Ignoriert den Text vom "Löschen"-Button
+        const clone = li.cloneNode(true);
+        clone.querySelectorAll("button").forEach(btn => btn.remove());
+        
+        const text = clone.textContent.trim().toUpperCase();
+
+        // Sucht nach dem Kürzel am Ende der Zeile (z.B. "... A" oder "·.. E")
+        for (let i = 0; i < reihenfolge.length; i++) {
+            const kuerzel = reihenfolge[i];
+            const regex = new RegExp(`([.·]\\s*|\\s+)${kuerzel}$`);
+            if (regex.test(text)) {
+                return i;
+            }
+        }
+        return 999; // Einträge ohne Händler landen ganz unten
+    }
+
+    const eintraege = Array.from(liste.getElementsByTagName("li"));
+
+    eintraege.sort((a, b) => {
+        return holeHaendlerIndex(a) - holeHaendlerIndex(b);
+    });
+
+    // Schreibt die sortierten Einträge zurück in die Liste
+    eintraege.forEach(li => liste.appendChild(li));
+}
+
