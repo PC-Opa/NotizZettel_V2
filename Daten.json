@@ -39,6 +39,11 @@
       "text": "Pilze ganze Köpfe",
       "haendler": "",
       "erledigt": false
+    },
+    {
+      "text": "Kaffeesahne/milch",
+      "haendler": "",
+      "erledigt": false
     }
   ],
   "woerter": [
@@ -328,7 +333,6 @@
     "mettwurst",
     "tee",
     "kochschinken",
-    "kaffeesahne/milch",
     "natron",
     "kä",
     "käse",
