@@ -1,49 +1,34 @@
 {
   "notizen": [
     {
-      "text": "Ofen- und Grillschale",
-      "haendler": "A",
-      "erledigt": false
-    },
-    {
-      "text": "Gas",
-      "haendler": "Ac",
-      "erledigt": false
-    },
-    {
-      "text": "Buschbohnen Grün",
-      "haendler": "E",
-      "erledigt": false
-    },
-    {
       "text": "Milch",
       "haendler": "L",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "text": "Speckwürfel",
       "haendler": "L",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "text": "Joghurt",
       "haendler": "L",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "text": "Küchentücher",
       "haendler": "",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "text": "Pilze ganze Köpfe",
       "haendler": "",
-      "erledigt": false
+      "erledigt": true
     },
     {
       "text": "Kaffeesahne/milch",
       "haendler": "",
-      "erledigt": false
+      "erledigt": true
     }
   ],
   "woerter": [
@@ -368,6 +353,9 @@
     "kartoffeln",
     "apfel",
     "schmalz",
-    "rotkohl"
+    "rotkohl",
+    "buschbohnen grün",
+    "ofen- und grillschale",
+    "gas"
   ]
 }
