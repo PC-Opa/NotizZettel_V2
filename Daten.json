@@ -1,36 +1,5 @@
 {
-  "notizen": [
-    {
-      "text": "Milch",
-      "haendler": "L",
-      "erledigt": true
-    },
-    {
-      "text": "Speckwürfel",
-      "haendler": "L",
-      "erledigt": true
-    },
-    {
-      "text": "Joghurt",
-      "haendler": "L",
-      "erledigt": true
-    },
-    {
-      "text": "Küchentücher",
-      "haendler": "",
-      "erledigt": true
-    },
-    {
-      "text": "Pilze ganze Köpfe",
-      "haendler": "",
-      "erledigt": true
-    },
-    {
-      "text": "Kaffeesahne/milch",
-      "haendler": "",
-      "erledigt": true
-    }
-  ],
+  "notizen": [],
   "woerter": [
     "1000gr",
     "16x20",
@@ -356,6 +325,12 @@
     "rotkohl",
     "buschbohnen grün",
     "ofen- und grillschale",
-    "gas"
+    "gas",
+    "milch",
+    "speckwürfel",
+    "joghurt",
+    "küchentücher",
+    "pilze ganze köpfe",
+    "kaffeesahne/milch"
   ]
 }
