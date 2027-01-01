@@ -16,6 +16,21 @@
       "erledigt": false
     },
     {
+      "text": "Tafelspitz",
+      "haendler": "L",
+      "erledigt": false
+    },
+    {
+      "text": "Magentropfen",
+      "haendler": "R",
+      "erledigt": false
+    },
+    {
+      "text": "Magnesium",
+      "haendler": "R",
+      "erledigt": false
+    },
+    {
       "text": "Lätta",
       "haendler": "",
       "erledigt": false
@@ -182,6 +197,7 @@
     "Spice-Aftershafe",
     "Steak",
     "Suppengrün",
+    "Tafelspitz",
     "Tee",
     "TeewurstGrün",
     "Test",
@@ -283,7 +299,6 @@
     "aufschnitt",
     "gefl.fleischwurst",
     "eier12",
-    "magnesium",
     "speckklüten",
     "kaffee heinke 5x",
     "riha",
@@ -320,7 +335,6 @@
     "fischermans",
     "aaa akku",
     "laflute",
-    "magentropfen",
     "sahne",
     "käse",
     "weiße bohnen",
